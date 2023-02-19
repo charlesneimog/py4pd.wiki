@@ -11,27 +11,22 @@ First you need to install the `py4pd`, to do that, open PureData, go to `Help` â
   <tr>
     <th>py4pd Version</th>
     <th>Python Version</th>
-    <th> Link for Python</th>
   </tr>
   <tr>
     <td>0.4.0</td>
-    <td>Python 3.11</td>
-    <td><a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
+    <td>Python 3.11 <b> | </b> <a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
   </tr>
   <tr>
     <td>0.3.0</td>
-    <td>Python 3.11</td>
-    <td><a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
+    <td>Python 3.11 <b> | </b> <a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
   </tr>
   <tr>
     <td>0.2.0</td>
-    <td>Python 3.10</td>
-    <td><a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
+    <td>Python 3.10 <b> | </b> <a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
 
   </tr>
   <tr>
     <td>0.1.0</td>
-    <td>Python 3.10</td>
-    <td><a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
+    <td>Python 3.10 <b> | </b> <a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
   </tr>
 </table>
