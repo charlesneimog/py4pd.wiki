@@ -1,6 +1,6 @@
 ### Introduction
 
-py4pd allows the use of Python within PureData. It has the same goal as py/pyext, being simpler to keep up to date, to use modules, and other things. 
+`py4pd` allows the use of Python within PureData. It has the same goal as py/pyext, being simpler to keep up to date, to use modules, and other things. The aim is to expand the PureData possibilities with all functions available with modules like `music21`, `neoscore`, and `om_py`, my module where I am implementing functions and methods from OpenMusic.
 
 
 ### How to Install
@@ -30,3 +30,27 @@ First you need to install the `py4pd`, to do that, open PureData, go to `Help` â
     <td>Python 3.10 <b> | </b> <a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
   </tr>
 </table>
+
+### Configuration
+
+#### Use External Modules in PureData Patches
+
+The main aim of `py4pd` is to use external modules. To install modules to be used by `py4pd` you need to install modules inside a folder called `py-modules`. For example, if I want to use `neoscore` in my `pd` patches I can run `pip install neoscore -t py-modules` inside the folder where I am working. The `-t` option means `target` or the folder where the external modules will be installed. 
+
+##### Share patches
+For research purposes, it is possible to re-use `py-modules` in another computers of the same plataform. For example, if `py-modules` is created in Windows computers, will be possible to re-use the folder without need a new installation. This can contribute with the share of your researcher make in pure Python. 
+
+##### Using conda enviroment
+
+It is possible to use enviroment of conda or others, for that you have 2 option.
+* Send the `packages` message +  the pathname where the modules are, or
+* Use one file called `py4pd.cfg` inside the `pd` patch. 
+
+For example, if I want to use my conda enviroment called `composition`, I can save the `py4pd.cfg` with the following config:
+```
+
+packages = /home/neimog/miniconda3/envs/composition/lib/python3.11/site-packages
+
+```
+
+###
