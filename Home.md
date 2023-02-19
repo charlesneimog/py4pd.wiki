@@ -32,6 +32,6 @@ First you need to install the `py4pd`, to do that, open PureData, go to `Help` â
   <tr>
     <td>0.1.0</td>
     <td>Python 3.10</td>
-    <td><a href="https://www.python.org/downloads/release/python-3100/" target="_blank">Download</a></td>
+    <p>Check out <a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a>.</p>
   </tr>
 </table>
