@@ -42,7 +42,7 @@ For research purposes, it is possible to re-use `py-modules` in another computer
 
 #### Using conda enviroment
 
-It is possible to use enviroment of conda or others, for that you have 2 option.
+It is possible to use enviroment of conda or others, for that you have 2 options.
 * Send the `packages` message +  the pathname where the modules are, or
 * Use one file called `py4pd.cfg` inside the `pd` patch. 
 
