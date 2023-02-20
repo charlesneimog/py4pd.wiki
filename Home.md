@@ -46,11 +46,19 @@ It is possible to use enviroment of conda or others, for that you have 2 option.
 * Send the `packages` message +  the pathname where the modules are, or
 * Use one file called `py4pd.cfg` inside the `pd` patch. 
 
-For example, if I want to use my conda enviroment called `composition`, I can save the `py4pd.cfg` with the following config:
+For example, if I want to use my conda enviroment called `composition`, You can save the `py4pd.cfg` with the following config:
 ```
 
 packages = /home/neimog/miniconda3/envs/composition/lib/python3.11/site-packages
 
 ```
+This same idea can be used by other parameters, like `thread`. Where `thread = 1` means that it is enable and `thread = 0` means it is disable. 
+
+```
+
+thread = 1
+
+```
+
 
 ###
