@@ -35,7 +35,7 @@ First you need to install the `py4pd`, to do that, open PureData, go to `Help` â
 
 ### Use External Modules in PureData Patches
 
-The main aim of `py4pd` is to use external modules. To install modules to be used by `py4pd` you need to install modules inside a folder called `py-modules`. For example, if I want to use `neoscore` in my `pd` patches I can run `pip install neoscore -t py-modules` inside the folder where I am working. The `-t` option means `target` or the folder where the external modules will be installed. 
+The main aim of `py4pd` is to use external modules. To install modules to be used by `py4pd` you need to install modules inside a folder called `py-modules`. For example, if I want to use `neoscore` in my `pd` patches I can run `pip install neoscore -t py-modules` inside the folder where is the patch the you are working. The `-t` option means `target` or the folder where the external modules will be installed. 
 
 #### Sharing patches
 For research purposes, it is possible to re-use `py-modules` in another computers of the same plataform. For example, if `py-modules` is created in Windows computers, will be possible to re-use the folder without need a new installation. This can contribute with the share of your researcher make in pure Python. 
