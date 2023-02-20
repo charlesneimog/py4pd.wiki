@@ -5,7 +5,7 @@
 
 ## How to Install
 
-First you need to install the `py4pd`, to do that, open PureData, go to `Help` → `Find Packages`, and search for `py4pd`. Finally install it. I am trying to make possible use py4pd without install Python, this is not possible yet, so you need to install Python. The Python version must be the same version that `py4pd` is using. This information is available in inside the py4pd help file or the the table:
+First you need to install the `py4pd`, to do that, open PureData, go to `Help` → `Find Externals`, and search for `py4pd`. Finally install it. I am trying to make possible use py4pd without install Python, this is not possible yet, so you need to install Python. The Python version must be the same version that `py4pd` is using. This information is available in inside the py4pd help file or the the table:
 
 <table style="width:100%">
   <tr>
