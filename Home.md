@@ -52,7 +52,7 @@ For example, if I want to use my conda enviroment called `composition`, I can sa
 packages = /home/neimog/miniconda3/envs/composition/lib/python3.11/site-packages
 
 ```
-This same idea can be used by other parameters, like `thread`. Where `thread = 1` means that it is enable and `thread = 0` means it is disable. 
+This same idea can be used by other parameters, like `thread`. Where `thread = 1` means that it is enable and `thread = 0` means it is disable for all `py4pd` objects inside the current `pd` patch.
 
 ```
 
