@@ -46,7 +46,7 @@ It is possible to use enviroment of conda or others, for that you have 2 options
 * Send the `packages` message +  the pathname where the modules are, or
 * Use one file called `py4pd.cfg` inside the folder where the `pd` patch is located.
 
-For example, if I want to use my conda enviroment called `composition`, You can save the `py4pd.cfg` with the following config:
+For example, if I want to use my conda enviroment called `composition`, I can save the `py4pd.cfg` with the following config:
 ```
 
 packages = /home/neimog/miniconda3/envs/composition/lib/python3.11/site-packages
