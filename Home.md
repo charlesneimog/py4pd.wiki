@@ -2,7 +2,7 @@
 
 `py4pd` allows the use of Python within PureData. It has the same goal as py/pyext, being simpler to keep up to date, to use modules, and other things. The aim is to expand the PureData possibilities with all functions available with modules like `music21`, `neoscore`, and `om_py`, my module where I am implementing functions and methods from OpenMusic.
 
-If you want to use `py4pd` (without Python Programing) I'd recommend to go to: Users examples.
+If you want to use `py4pd` (without Python Programing) I'd recommend to go to: `Object Documentation`.
 
 
 ## How to Install
