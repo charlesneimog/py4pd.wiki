@@ -2,6 +2,8 @@
 
 `py4pd` allows the use of Python within PureData. It has the same goal as py/pyext, being simpler to keep up to date, to use modules, and other things. The aim is to expand the PureData possibilities with all functions available with modules like `music21`, `neoscore`, and `om_py`, my module where I am implementing functions and methods from OpenMusic.
 
+If you want to use `py4pd` (without Python Programing) I'd recommend to go to: Users examples.
+
 
 ## How to Install
 
@@ -48,17 +50,25 @@ It is possible to use enviroment of conda or others, for that you have 2 options
 
 For example, if I want to use my conda enviroment called `composition`, I can save the `py4pd.cfg` with the following config:
 ```
-
 packages = /home/neimog/miniconda3/envs/composition/lib/python3.11/site-packages
 
 ```
-This same idea can be used by other parameters, like `thread`. Where `thread = 1` means that it is enable and `thread = 0` means it is disable for all `py4pd` objects inside the current `pd` patch.
+
+#### Config for py4pd
+
+The idea of packages can be used for others parameters, like `thread` or `editor`. Where `thread = 1` means that it is enable and `thread = 0` means it is disable for all `py4pd` objects inside the current `pd` patch. 
+
+:warning: `py4pd` is not working with threads yet, I am waiting for the PEP 684 implementation in Python. It will be more stable and easy.
 
 ```
-
 thread = 1
 
 ```
 
+Finally, you can use this idea with the keyword `editor`. There are, for now, four implemented editors: `vscode`, `nvim` (tested), and `sublime` and `emacs` (not tested). The standard editor is `vscode`, if you want to use, for example, `nvim` you can set `editor = nvim` inside `py4pd.cfg` or use the message `editor nvim` from puredata.
+```
+editor = nvim
+```
+See the example in puredata environment. 
 
-###
+![Editor Example](https://user-images.githubusercontent.com/31707161/220961739-02cc8db3-6d5b-4d92-a4bf-e1aad27245f6.gif)
