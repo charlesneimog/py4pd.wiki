@@ -4,6 +4,10 @@
 
 If you want to use `py4pd` (without Python Programing) I'd recommend to go to: `Object Documentation`.
 
+#### Generations of Scores
+
+<img src="https://user-images.githubusercontent.com/31707161/221920333-3c7cfba3-9140-4461-bcdd-a089bf66c577.gif" width=80% height=80%> 
+
 
 ## How to Install
 
