@@ -19,6 +19,10 @@ First you need to install the `py4pd`, to do that, open PureData, go to `Help` â
     <th>Python Version</th>
   </tr>
   <tr>
+    <td>0.5.0</td>
+    <td>Python 3.11 <b> | </b> <a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
+  </tr>
+  <tr>
     <td>0.4.0</td>
     <td>Python 3.11 <b> | </b> <a href="https://www.python.org/downloads/release/python-3110/" target="_blank">Download</a></td>
   </tr>
